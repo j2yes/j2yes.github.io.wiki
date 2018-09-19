@@ -1,0 +1,42 @@
+Lets fill it up.
+
+- OPERATING SYSTEM
+- DATA STRUCTURE
+- NETWORK
+- ALGORITHM
+- JAVA
+  - BASIC
+  - PATTERN
+  - SPRING
+  - JPA
+- JAVASCRIPT
+  - BASIC
+  - ECMA6
+  - PATTERN
+  - NODEJS
+    - make node modules
+  - MOCHA
+- DATABASE
+  - MYSQL
+- REGULAR EXPRESSION
+- WEB
+  - CSS
+    - bootstrap
+  - HTML
+  - HTTP
+  - HTTP2
+- MOBILE
+  - IONIC2
+  - NATIVE SCRIPT
+- AWS
+- DEVOPS
+  - JENKINS
+  - DOCKER
+  - VAGRANT
+  - SERVER
+    - nginx
+    - tomcat
+- TOOLS
+  - INTELLIJ
+  - SUBLIMETEXT
+  - VIM
