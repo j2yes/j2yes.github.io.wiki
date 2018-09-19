@@ -26,8 +26,7 @@ Lets fill it up.
   - HTTP
   - HTTP2
 - MOBILE
-  - IONIC2
-  - NATIVE SCRIPT
+  - REACT NATIVE
 - AWS
 - DEVOPS
   - JENKINS
