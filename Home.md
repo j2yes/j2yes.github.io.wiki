@@ -87,6 +87,8 @@
 
 ## Related Link
 - KOCW(Korea Open Course Ware) : http://www.kocw.net
+- SNOW : http://www.snow.or.kr
+- 한국 데이터 진흥원 : http://cyber.dbguide.net/lecture.php?action=view&no=138
 - Cousera : https://www.coursera.org
 - Khanacademy : https://ko.khanacademy.org
 - Udacity : https://udacity.com
