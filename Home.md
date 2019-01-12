@@ -1,41 +1,99 @@
-Lets fill it up.
+## Lets fill it up.
 
 - OPERATING SYSTEM
+  - LINUX
+    - [] BOOK : Redhat Fedora 리눅스 서버 & 네트워크 3판
+    - SHELL SCRIPT
+    - COMMAND
 - DATA STRUCTURE
 - NETWORK
+  - [x] BOOK : 성공과 실패를 결정하는 1%의 네트워크 원리
+  - [x] BOOK : TCP/IP 쉽게, 더 쉽게
+  - [] KOCW : 컴퓨터 네트워크 (이대, 이미정교수님)
 - ALGORITHM
+  - Codility
 - JAVA
   - BASIC
+    - [x] BOOK : JAVA의 정석
   - PATTERN
   - SPRING
+    - [] BOOK : 토비의 스프링 3
+    - [x] BOOK : 가장 빨리 만나는 스프링부트
   - JPA
 - JAVASCRIPT
   - BASIC
+    - [] BOOK : 자바스크립트 완벽 가이드
+    - [] BOOK : 인사이드 자바스크립트
   - ECMA6
   - PATTERN
   - NODEJS
     - make node modules
   - MOCHA
-- DATABASE
+  - Jest
+  - vuejs / vuex
+- DART
+  - FLUTTER
+- DATABASE (Storage)
   - MYSQL
+  - Mongodb
+  - Redis
+  - Memcached
+  - Kafka
+  - Hbase
+  - SQL
+    - [x] BOOK : SQL 전문가 가이드 (2/3)
+    - [x] BOOK : 데이터아키텍처 전문가 가이드 (4/6)
+    - [] BOOK : 오라클 성능 고도화 원리와 해법 1
+    - [] BOOK : 오라클 성능 고도화 원리와 해법 2
 - REGULAR EXPRESSION
+  - [] BOOK : 손에 잡히는 정규 표현식
 - WEB
   - CSS
     - bootstrap
   - HTML
   - HTTP
+    - [x] BOOK : 그림으로 배우는 http & network basic
+    - [] BOOK : http 완벽가이드
   - HTTP2
+  - OAuth2
 - MOBILE
   - REACT NATIVE
 - AWS
+- GIT
+  - GITFLOW
+  - Github Flow
 - DEVOPS
   - JENKINS
+  - NEXUS
+  - SONARQUBE
+  - Deepscan
+  - Clover
+  - Puppeteer
   - DOCKER
   - VAGRANT
   - SERVER
-    - nginx
-    - tomcat
+    - Nginx
+    - Tomcat
+- SEARCHENGINE
+  - Solr
+  - ElasticSearch
 - TOOLS
   - INTELLIJ
   - SUBLIMETEXT
   - VIM
+- Foreign Languages
+  - English
+  - Chinese
+
+## Related Link
+- KOCW(Korea Open Course Ware) : http://www.kocw.net
+- Cousera : https://www.coursera.org
+- Khanacademy : https://ko.khanacademy.org
+- Udacity : https://udacity.com
+- Udemy : https://www.udemy.com
+- Codility : https://www.codility.com
+- Programmers : https://programmers.co.kr
+- 백준 알고리즘 : https://www.acmicpc.net
+- 코딩 도장 :  http://codingdojang.com
+- 코드 그라운드 : https://www.codeground.org
+- BOOK LIST : https://docs.google.com/spreadsheets/d/1sQQmSalRUcPXFz8uJodAcxrad_19oHAlvCSj35VVX3c/edit?usp=drivesdk
