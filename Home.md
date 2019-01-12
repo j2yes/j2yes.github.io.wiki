@@ -96,4 +96,14 @@
 - 백준 알고리즘 : https://www.acmicpc.net
 - 코딩 도장 :  http://codingdojang.com
 - 코드 그라운드 : https://www.codeground.org
+- web developer roadmap : https://github.com/kamranahmedse/developer-roadmap
+- Web Development Tutorial : http://poiemaweb.com
+- https://developer.ibm.com
+- https://github.com/nhnent/fe.javascript/wiki
+- https://developer.mozilla.org
+- 프로그래머 필독서 50선 : http://blog.weirdx.io/post/23787
 - BOOK LIST : https://docs.google.com/spreadsheets/d/1sQQmSalRUcPXFz8uJodAcxrad_19oHAlvCSj35VVX3c/edit?usp=drivesdk
+- 경제관련 추천 도서 : http://ppss.kr/archives/53188
+
+
+
