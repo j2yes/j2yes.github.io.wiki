@@ -2,7 +2,7 @@
 
 - OPERATING SYSTEM
   - LINUX
-    - [] BOOK : Redhat Fedora 리눅스 서버 & 네트워크 3판
+    - [ ] BOOK : Redhat Fedora 리눅스 서버 & 네트워크 3판
     - SHELL SCRIPT
     - COMMAND
 - DATA STRUCTURE
